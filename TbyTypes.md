@@ -58,7 +58,7 @@ tby_branch_add("Normal textbox!");
 <td>
 <code lang="gml"><strong>TbyType.Bubble</strong>,</code><br />
 <code lang="gml">message:String,</code><br />
-<code lang="gml">?instance:Number</code>
+<code lang="gml">?instance_id:Number</code>
 </td>
 
 <!-- Description -->
