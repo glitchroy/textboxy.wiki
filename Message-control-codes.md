@@ -1,6 +1,4 @@
 # Message control codes
-
-# Table template
 <table>
 <tr>
   <th>Definition</th>
