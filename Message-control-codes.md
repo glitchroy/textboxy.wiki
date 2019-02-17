@@ -45,7 +45,7 @@ tby_branch_add(
 <td>
 <pre lang="gml">
 tby_branch_add(
-  "[ev|speed|3]Hmmmmmm.....[ev|wait|0.5][ev|speed|1] Yes!!"
+  "[ev|speed|3]Hmmmm...[ev|wait|0.5][ev|speed|1] Yes!!"
 );
 </pre>
 </td>
