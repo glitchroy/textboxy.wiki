@@ -7,7 +7,7 @@
     * [TbyOptions](./TbyOptions)
     * [Message control codes](./Message-control-codes)
   * Advanced
-    * [Callbacks](./Callbacks)
+    * [Hooks](./Hooks)
   * Tips
     * [Shorthands](./Shorthands)
 * [Examples](./Examples)
