@@ -45,7 +45,7 @@ tby_branch_add(
 <td>
 <pre lang="gml">
 tby_branch_add(
-  "Stop![ev|wait|0.5] Wait a second![ev|wait|1] Huh."
+  "[ev|speed|3]Hmmmmmm.....[ev|wait|0.5][ev|speed|1] Yes!!"
 );
 </pre>
 </td>
