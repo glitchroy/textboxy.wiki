@@ -1,5 +1,6 @@
 * [Home](./Home)
 * [Installation](./Installation)
+* [Updating](./Updating)
 * [Getting started](./Getting-started)
 * Documentation
   * Basic
