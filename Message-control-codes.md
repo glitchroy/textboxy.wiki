@@ -150,4 +150,28 @@ tby_branch_add(
 </tr>
 <!-- -->
 <!-- -->
+<!-- New entry -->
+<tr>
+
+<!-- Definition -->
+<td>
+<code lang="gml">[]</code><br />
+</td>
+
+<!-- Description -->
+<td>Cancels all effects that are not one-time (e.g. <code>[ev|</code>-based).</td> 
+
+<!-- Example -->
+<td>
+<pre lang="gml">
+tby_branch_add(
+  "[wave][rainbow]Woohoo![] I'm just a plain ol' text."
+);
+</pre>
+</td>
+</td>
+
+</tr>
+<!-- -->
+<!-- -->
 </table>
