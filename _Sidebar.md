@@ -8,6 +8,7 @@
     * [Message control codes](./Message-control-codes)
   * Advanced
     * [Hooks](./Hooks)
+    * [Adding new fonts](./Adding-new-fonts)
   * Tips
     * [Shorthands](./Shorthands)
 * [Examples](./Examples)
