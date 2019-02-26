@@ -1,5 +1,11 @@
 # `TbyType`s
 
+### Table of contents
+- [Different textboxes](#Different-textboxes)
+- [Flow control](#Flow-control)
+- [Technical](#Technical)
+---
+
 ## Different textboxes
 
 <table>
