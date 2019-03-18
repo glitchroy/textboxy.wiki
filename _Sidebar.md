@@ -9,6 +9,7 @@
     * [Message control codes](./Message-control-codes)
   * Advanced
     * [Hooks](./Hooks)
+    * [External strings](./External-strings)
     * [Adding new fonts](./Adding-new-fonts)
   * Tips
     * [Shorthands](./Shorthands)
