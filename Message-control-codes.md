@@ -11,7 +11,7 @@
 
 <!-- Definition -->
 <td>
-<code lang="gml">[ev|wait|&lt;number&gt;]</code><br />
+<code lang="gml">[ev,wait,&lt;number&gt;]</code><br />
 </td>
 
 <!-- Description -->
@@ -21,7 +21,7 @@
 <td>
 <pre lang="gml">
 tby_branch_add(
-  "Stop![ev|wait|0.5] Wait a second![ev|wait|1] Huh."
+  "Stop![ev,wait,0.5] Wait a second![ev,wait,1] Huh."
 );
 </pre>
 </td>
@@ -35,7 +35,7 @@ tby_branch_add(
 
 <!-- Definition -->
 <td>
-<code lang="gml">[ev|speed|&lt;number&gt;]</code><br />
+<code lang="gml">[ev,speed,&lt;number&gt;]</code><br />
 </td>
 
 <!-- Description -->
@@ -45,7 +45,7 @@ tby_branch_add(
 <td>
 <pre lang="gml">
 tby_branch_add(
-  "[ev|speed|3]Hmmmm...[ev|wait|0.5][ev|speed|1] Yes!!"
+  "Stop![ev,wait,0.5] Wait a second![ev,wait,1] Huh."
 );
 </pre>
 </td>
@@ -59,7 +59,56 @@ tby_branch_add(
 
 <!-- Definition -->
 <td>
-<code lang="gml">[c_&lt;color&gt;]</code><br />
+<code lang="gml">[ev,script,&lt;script_name&gt;,&lt;optional_arguments&gt;]</code><br />
+</td>
+
+<!-- Description -->
+<td>Calls the specified script with optional arguments.</td> 
+
+<!-- Example -->
+<td>
+<pre lang="gml">
+tby_branch_add(
+  "I'll show you a message box!
+  [ev,script,show_message,Hey there]"
+);
+</pre>
+</td>
+</td>
+
+</tr>
+<!-- -->
+<!-- -->
+<!-- New entry -->
+<tr>
+
+<!-- Definition -->
+<td>
+<code lang="gml">[&lt;font_name&gt;]</code><br />
+</td>
+
+<!-- Description -->
+<td>Changes the font used.</td> 
+
+<!-- Example -->
+<td>
+<pre lang="gml">
+tby_branch_add(
+  "I look [newFont]different somehow...[/f]!"
+);
+</pre>
+</td>
+</td>
+
+</tr>
+<!-- -->
+<!-- -->
+<!-- New entry -->
+<tr>
+
+<!-- Definition -->
+<td>
+<code lang="gml">[c_&lt;color&gt;]</code>or<code>[#HEXCODE_IN_RGB]</code><br />
 </td>
 
 <!-- Description -->
@@ -155,17 +204,41 @@ tby_branch_add(
 
 <!-- Definition -->
 <td>
-<code lang="gml">[]</code><br />
+<code lang="gml">[&lt;name_of_sprite&gt;,&lt;image_index&gt;]</code><br />
 </td>
 
 <!-- Description -->
-<td>Cancels all effects that are not one-time (e.g. <code>[ev|</code>-based).</td> 
+<td>Insert a static sprite using the specified image index.</td> 
 
 <!-- Example -->
 <td>
 <pre lang="gml">
 tby_branch_add(
-  "[wave][rainbow]Woohoo![] I'm just a plain ol' text."
+  "Look at this: [sprTest,0]"
+);
+</pre>
+</td>
+</td>
+
+</tr>
+<!-- -->
+<!-- -->
+<!-- New entry -->
+<tr>
+
+<!-- Definition -->
+<td>
+<code lang="gml">[fa_left]</code>,<code lang="gml">[fa_center]</code>or<code lang="gml">[fa_right]</code><br />
+</td>
+
+<!-- Description -->
+<td>Aligns the text horizontally.</td> 
+
+<!-- Example -->
+<td>
+<pre lang="gml">
+tby_branch_add(
+  "Look at this: [sprTest,0]"
 );
 </pre>
 </td>
