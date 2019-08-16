@@ -14,3 +14,5 @@
   * Tips
     * [Shorthands](./Shorthands)
 * [Examples](./Examples)
+* Technical overview
+  * [objTby](./objTby)
