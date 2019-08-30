@@ -2,7 +2,7 @@
 * [Installation](./Installation)
 * [Updating](./Updating)
 * [Getting started](./Getting-started)
-* Documentation
+* **Documentation**
   * Basic
     * [TbyTypes](./TbyTypes)
     * [TbyConfig](./TbyConfig)
