@@ -5,7 +5,7 @@
 * Documentation
   * Basic
     * [TbyTypes](./TbyTypes)
-    * [TbyOptions](./TbyOptions)
+    * [TbyConfig](./TbyConfig)
     * [Message control codes](./Message-control-codes)
   * Advanced
     * [Hooks](./Hooks)
