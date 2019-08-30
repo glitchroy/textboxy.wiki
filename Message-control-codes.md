@@ -11,18 +11,18 @@
 
 <!-- Definition -->
 <td>
-<code lang="gml">[ev,wait,&lt;number&gt;]</code><br />
+<code lang="gml">[pause,&lt;number&gt;]</code><br />
 </td>
 
 <!-- Description -->
-<td>Waits for <code>number</code> seconds.</td> 
+<td>Pauses the text typewriter for <code>number</code> seconds.</td> 
 
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
-  "Stop![ev,wait,0.5] Wait a second![ev,wait,1] Huh."
-);
+tby_branch_create([
+  "Stop![pause,0.5] Wait a second![pause,1] Huh."
+]);
 </pre>
 </td>
 </td>
@@ -35,18 +35,18 @@ tby_branch_add(
 
 <!-- Definition -->
 <td>
-<code lang="gml">[ev,speed,&lt;number&gt;]</code><br />
+<code lang="gml">[speed,&lt;number&gt;]</code><br />
 </td>
 
 <!-- Description -->
-<td>Changes the text speed. A higher <code>number</code> means a higher wait time between steps, resulting in a slower speed. The default can be changed in the config.</td> 
+<td>Changes the text speed. A higher <code>number</code> corresponds to a higher typewriter speed. The default can be changed in the config.</td> 
 
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
-  "Stop![ev,wait,0.5] Wait a second![ev,wait,1] Huh."
-);
+tby_branch_create([
+  "Let's talk [speed,0.1]slowly[]."
+]);
 </pre>
 </td>
 </td>
@@ -59,7 +59,7 @@ tby_branch_add(
 
 <!-- Definition -->
 <td>
-<code lang="gml">[ev,script,&lt;script_name&gt;,&lt;optional_arguments&gt;]</code><br />
+<code lang="gml">[script,&lt;script_name&gt;,&lt;optional_arguments&gt;]</code><br />
 </td>
 
 <!-- Description -->
@@ -68,10 +68,34 @@ tby_branch_add(
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "I'll show you a message box!
-  [ev,script,show_message,Hey there]"
-);
+  [script,show_message,Hey there]"
+]);
+</pre>
+</td>
+</td>
+
+</tr>
+<!-- -->
+<!-- -->
+<!-- New entry -->
+<tr>
+
+<!-- Definition -->
+<td>
+<code lang="gml">[wait]</code><br />
+</td>
+
+<!-- Description -->
+<td>Waits for the user to press the advance key before continuing showing the message.</td> 
+
+<!-- Example -->
+<td>
+<pre lang="gml">
+tby_branch_create([
+  "Stop.[wait] Wait a minute."
+]);
 </pre>
 </td>
 </td>
@@ -93,9 +117,9 @@ tby_branch_add(
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "I look [newFont]different somehow...[/f]!"
-);
+]);
 </pre>
 </td>
 </td>
@@ -117,9 +141,9 @@ tby_branch_add(
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "I can't [c_red]believe it[/c_red]!"
-);
+]);
 </pre>
 </td>
 </td>
@@ -141,9 +165,9 @@ tby_branch_add(
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "Everything is [rainbow]awesome[/rainbow]!"
-);
+]);
 </pre>
 </td>
 </td>
@@ -160,14 +184,14 @@ tby_branch_add(
 </td>
 
 <!-- Description -->
-<td>Draws the text in a moving wave form. Strength can be adjusted on a per-branch level using <code>TbyOption.SetWave</code>. The default can be changed in the config.</td> 
+<td>Draws the text in a moving wave form. Strength and Frequency can be adjusted on a per-branch level. The default can also be changed in the config.</td> 
 
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "Why, [wave]hello there[/wave]..."
-);
+]);
 </pre>
 </td>
 </td>
@@ -184,14 +208,14 @@ tby_branch_add(
 </td>
 
 <!-- Description -->
-<td>Draws the text in a shaky fashion. Strength can be adjusted on a per-branch level using <code>TbyOption.SetShake</code>. The default can be changed in the config.</td> 
+<td>Draws the text in a shaky fashion. Strength can be adjusted on a per-branch level. The default can also be changed in the config.</td> 
 
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "[shake]I'm scared![/shake]"
-);
+]);
 </pre>
 </td>
 </td>
@@ -213,14 +237,15 @@ tby_branch_add(
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "Look at this: [sprTest,0]"
-);
+]);
 </pre>
 </td>
 </td>
 
 </tr>
+<!-- -->
 <!-- -->
 <!-- -->
 <!-- New entry -->
@@ -237,9 +262,9 @@ tby_branch_add(
 <!-- Example -->
 <td>
 <pre lang="gml">
-tby_branch_add(
+tby_branch_create([
   "Look at this: [sprTest,0]"
-);
+]);
 </pre>
 </td>
 </td>
