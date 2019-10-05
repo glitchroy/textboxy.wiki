@@ -68,7 +68,11 @@ tby_branch_destroy(branch:TbyBranch)
 </tr>
 
 <tr>
-  <th>`TbyCmd` for branches</th>
+  <th>
+
+`TbyCmd` for branches
+
+</th>
   <th>Note</th>
 </tr>
 
