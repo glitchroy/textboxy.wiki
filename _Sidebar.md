@@ -1,6 +1,6 @@
 <div align="center">
 
-<kbd align="left">
+<kbd>
 <div align="left">
 <h2><div align="center">textboxy</div></h2>
 <h3>
@@ -16,7 +16,7 @@
 
 <h3></h3>
 
-<kbd align="left">
+<kbd>
 <div align="left">
 <h2 align="center">Documentation</h2>
 <h3>
@@ -43,7 +43,7 @@
 
 <h3></h3>
 
-<kbd align="left">
+<kbd>
 <div align="left">
 <h2 align="center">Examples</h2>
 <h3>
@@ -56,7 +56,7 @@
 
 <h3></h3>
 
-<kbd align="left">
+<kbd>
 <div align="left">
 <h2 align="center">Technical overview</h2>
 <h3>
