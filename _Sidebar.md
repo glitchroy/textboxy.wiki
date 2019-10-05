@@ -1,5 +1,5 @@
 <code>
-<h3>
+<big>
 
 * [Home](./Home)
 * [Installation](./Installation)
