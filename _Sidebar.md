@@ -13,7 +13,7 @@
 </div>
 </kbd>
 
-<p></p>
+<h3></h3>
 
 <kbd align="left">
 <div align="left">
@@ -39,7 +39,7 @@
 </div>
 </kbd>
 
-<p></p>
+<h3></h3>
 
 <kbd align="left">
 <div align="left">
@@ -51,7 +51,7 @@
 </div>
 </kbd>
 
-<p></p>
+<h3></h3>
 
 <kbd align="left">
 <div align="left">
