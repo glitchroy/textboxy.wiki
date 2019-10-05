@@ -10,10 +10,11 @@
 
 
 <kbd>
-<h2>Documentation</h2>
+<b>Documentation</b>
 <h3>
 
-Basic:
+<ol><h3>Basics:</h3></ol>
+
 * [TbyTypes](./TbyTypes)
 * [TbyConfig](./TbyConfig)
 * [Message control codes](./Message-control-codes)
