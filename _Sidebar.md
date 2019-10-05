@@ -1,3 +1,6 @@
+<kbd>
+<h3>
+
 * [Home](./Home)
 * [Installation](./Installation)
 * [Updating](./Updating)
@@ -16,3 +19,6 @@
 * [Examples](./Examples)
 * Technical overview
   * [objTby](./objTby)
+
+</h3>
+</kbd>
