@@ -1,7 +1,7 @@
 <div align="center">
 
-<div align="left">
 <kbd align="left">
+<div align="left">
 <h3>
 
 * [Home](./Home)
@@ -9,11 +9,11 @@
 * [Updating](./Updating)
 * [Getting started](./Getting-started)
 </h3>
-</kbd>
 </div>
+</kbd>
 
-<div align="left">
 <kbd align="left">
+<div align="left">
 <h2 align="center">Documentation</h2>
 <h3>
 
@@ -31,26 +31,26 @@ Advanced:
 Tips:
 * [Shorthands](./Shorthands)
 </h3>
-</kbd>
 </div>
+</kbd>
 
-<div align="left">
 <kbd align="left">
+<div align="left">
 <h3>
 
 * [Examples](./Examples)
 </h3>
-</kbd>
 </div>
+</kbd>
 
-<div align="left">
 <kbd align="left">
+<div align="left">
 <h3>
 
 * Technical overview
   * [objTby](./objTby)
 </h3>
-</kbd>
 </div>
+</kbd>
 
 </div>
