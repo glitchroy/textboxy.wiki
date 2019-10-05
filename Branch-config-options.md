@@ -29,7 +29,7 @@ var _skin = [
   sprTbySkinArrowA
 ]
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.Skin,
     _skin
   )
@@ -56,7 +56,7 @@ tby_branch_create([
 <td>
 <pre lang="gml">
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.Instance, 
     instance_find(objTest, 0)
   )
@@ -83,7 +83,7 @@ tby_branch_create([
 <td>
 <pre lang="gml">
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.Callback, 
     my_callback_script
   )
@@ -111,7 +111,7 @@ tby_branch_create([
 <td>
 <pre lang="gml">
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.Placement, 
     TbyPlacement.Top
   )
@@ -138,7 +138,7 @@ tby_branch_create([
 <td>
 <pre lang="gml">
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.Sound, 
     sndTbySpeechDefault
   )
@@ -164,7 +164,7 @@ When the array is only one entry long, set the pitch to that level.</td>
 <td>
 <pre lang="gml">
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.SoundPitch, 
     [0.8, 1.2]
   )
@@ -196,7 +196,7 @@ tby_branch_create([
 <td>
 <pre lang="gml">
 tby_branch_create([
-  tby_branch_config(
+  tby_add_config(
     TbyConfig.WaveSpeed, 
     0.1
   )
