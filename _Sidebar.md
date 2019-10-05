@@ -66,7 +66,7 @@
 <h3>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-* [API reference](./API-reference]
+* [API reference](./API-reference)
 * [objTby](./objTby)
 * [GMEdit features](./GMEdit-features)
 * [Scribble](./Scribble)
