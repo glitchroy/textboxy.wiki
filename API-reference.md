@@ -5,6 +5,7 @@
 - [<samp>TbyBranch</samp>](#tbybranch)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+---
 
 This article provides a full API reference for scripts intended to be used by the user.  
 - `variable:Type` syntax refers to the expected type the variable should have

@@ -11,6 +11,7 @@
 - [Text effect options for scribble](#text-effect-options-for-scribble)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+---
 
 The `tby_add_config()` script inside a branch can modify a number of config options. These are the available options.
 
