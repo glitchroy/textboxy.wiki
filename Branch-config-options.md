@@ -1,206 +1,125 @@
 The `tby_add_config()` script inside a branch can modify a number of config options. These are the available options.
 
-<table>
-<tr>
-  <th>Definition</th>
-  <th>Description</th>
-  <th>Example</th>
-</tr>
-
-<!-- New entry -->
-<tr>
-
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.Skin</strong>,</code><br />
-<code lang="gml">skin:Array</code><br />
-</td>
-
-<!-- Description -->
-<td>Sets the textbox skin.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## <samp>TbyConfig.Skin</samp>
+Sets the textbox skin.
+### Reference
+```js
+tby_add_config(TbyConfig.Skin, skin:Array)
+```
+### Example
+```js
 var _skin = [
   sprTbySkinFrameA,
   sprTbySkinBubbleA,
   sprTbySkinPauseA,
   sprTbySkinArrowA
-]
+];
+
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.Skin,
-    _skin
-  )
+  /* ... */
+  tby_add_config(TbyConfig.Skin, _skin),
+  /* ... */
 ]);
-</td>
-</td>
+```
 
-</tr>
-<!-- -->
-<!-- -->
-<!-- New entry -->
-<tr>
 
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.Instance</strong>,</code><br />
-<code lang="gml">instance_id:Number</code><br />
-</td>
-
-<!-- Description -->
-<td>Sets the instance for text bubbles until it is changed again or the branch is finished.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## <samp>TbyConfig.Instance</samp>
+Sets the instance for text bubbles until it is changed again or the branch is finished.
+### Reference
+```js
+tby_add_config(TbyConfig.Instance, instance:Number)
+```
+### Example
+```js
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.Instance, 
-    instance_find(objTest, 0)
-  )
+  /* ... */
+  tby_add_config(TbyConfig.Instance, instance_find(objMyObj, 0)),
+  /* ... */
 ]);
-</td>
-</td>
+```
 
-</tr>
-<!-- -->
-<!-- -->
-<!-- New entry -->
-<tr>
 
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.Callback</strong>,</code><br />
-<code lang="gml">script_id:Number</code><br />
-</td>
-
-<!-- Description -->
-<td>Sets a callback script to be called right when the branch is finished.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## <samp>TbyConfig.Callback</samp>
+Sets a callback script to be called right when the branch is finished.
+### Reference
+```js
+tby_add_config(TbyConfig.Callback, script_id:Number)
+```
+### Example
+```js
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.Callback, 
-    my_callback_script
-  )
+  /* ... */
+  tby_add_config(TbyConfig.Callback, my_callback_script),
+  /* ... */
 ]);
-</td>
-</td>
+```
 
-</tr>
-<!-- -->
-<!-- -->
-<!-- New entry -->
-<tr>
 
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.Placement</strong>,</code><br />
-<code lang="gml">placement:TbyPlacement</code><br />
-</td>
-
-<!-- Description -->
-<td>Sets the placement of normal textboxes to be one of the following: <code>TbyPlacement.Top</code>, <code>.Middle</code>, <code>.Bottom</code> or <code>.Auto</code>.
-<code>TbyPlacement.Auto</code> automatically adjust the placement to never obscure the instance defined as <code>tby_normal_object_respect_auto</code> in the config. It is also the default.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## <samp>TbyConfig.Placement</samp>
+Sets the placement of normal textboxes to be one of the following: `TbyPlacement.Top`, `.Middle`, `.Bottom` or `.Auto`. `TbyPlacement.Auto` automatically adjust the placement to never obscure the instance defined as `tby_game_object_respect_auto` in the config. It is also the default.
+### Reference
+```js
+tby_add_config(TbyConfig.Placement, placement:TbyPlacement)
+```
+### Example
+```js
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.Placement, 
-    TbyPlacement.Top
-  )
+  /* ... */
+  tby_add_config(TbyConfig.Placement, TbyPlacement.Top),
+  /* ... */
 ]);
-</td>
-</td>
+```
 
-</tr>
-<!-- -->
-<!-- -->
-<!-- New entry -->
-<tr>
 
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.Sound</strong>,</code><br />
-<code lang="gml">sound_asset:Number</code><br />
-</td>
-
-<!-- Description -->
-<td>Sets the sound to be played when characters appear.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## <samp>TbyConfig.Sound</samp>
+Sets the sound effect to be played when characters appear.
+### Reference
+```js
+tby_add_config(TbyConfig.Sound, sound_asset:Number)
+```
+### Example
+```js
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.Sound, 
-    sndTbySpeechDefault
-  )
+  /* ... */
+  tby_add_config(TbyConfig.Sound, sndTbySpeechDefault),
+  /* ... */
 ]);
-</td>
-</td>
+```
 
-</tr>
-<!-- New entry -->
-<tr>
 
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.SoundPitch</strong>,</code><br />
-<code lang="gml">pitch_range:Array</code><br />
-</td>
-
-<!-- Description -->
-<td>Sets the random range a text sound is pitched.
-When the array is only one entry long, set the pitch to that level.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## <samp>TbyConfig.SoundPitch</samp>
+Sets the random range a text sound is pitched. When the array is only one entry long, set the pitch to that level.
+### Reference
+```js
+tby_add_config(TbyConfig.SoundPitch, pitch_range:Array)
+```
+### Example
+```js
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.SoundPitch, 
-    [0.8, 1.2]
-  )
+  /* ... */
+  tby_add_config(TbyConfig.SoundPitch, [0.8, 1.2]),
+  /* ... */
 ]);
-</td>
-</td>
+```
 
-</tr>
-<!-- New entry -->
-<tr>
 
-<!-- Definition -->
-<td>
-<code lang="gml"><strong>TbyConfig.WaveSize</strong></code>&nbsp;/<br />
-<code lang="gml"><strong>TbyConfig.WaveFrequency</strong></code>&nbsp;/<br />
-<code lang="gml"><strong>TbyConfig.WaveSpeed</strong></code>&nbsp;/<br />
-<code lang="gml"><strong>TbyConfig.ShakeSize</strong></code>&nbsp;/<br />
-<code lang="gml"><strong>TbyConfig.ShakeSpeed</strong></code>&nbsp;/<br />
-<code lang="gml"><strong>TbyConfig.RainbowWeight</strong></code>&nbsp;/<br />
-<code lang="gml"><strong>TbyConfig.RainbowSpeed</strong></code>,
-<br />
-<code lang="gml">pitch_range:Array</code><br />
-</td>
-
-<!-- Description -->
-<td>Various config options for scribble text effects. The defaults are all defined in the config file.</td> 
-
-<!-- Example -->
-<td>
-<pre lang="gml">
+## Text effect options for scribble
+Various options to control the text effects scribble provides.
+### Reference
+```js
+tby_add_config(TbyConfig.WaveSize, value:Number)
+tby_add_config(TbyConfig.WaveFrequency, value:Number)
+tby_add_config(TbyConfig.WaveSpeed, value:Number)
+tby_add_config(TbyConfig.ShakeSize, value:Number)
+tby_add_config(TbyConfig.ShakeSpeed, value:Number)
+tby_add_config(TbyConfig.RainbowWeight, value:Number)
+tby_add_config(TbyConfig.RainbowSpeed, value:Number)
+```
+### Example
+```js
 tby_branch_create([
-  tby_add_config(
-    TbyConfig.WaveSpeed, 
-    0.1
-  )
+  /* ... */
+  tby_add_config(TbyConfig.WaveSpeed, 0.1),
+  /* ... */
 ]);
-</td>
-</td>
-</table>
+```
