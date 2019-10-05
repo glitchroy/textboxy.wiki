@@ -1,6 +1,3 @@
-<kbd>
-<h3>
-
 * [Home](./Home)
 * [Installation](./Installation)
 * [Updating](./Updating)
