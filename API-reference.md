@@ -9,7 +9,7 @@ This article provides a full API reference for scripts intended to be used by th
 <!-- -->
 
 <tr>
-  <th>Definition</th>
+  <th>TbyBranch lifecycle</th>
   <th>Note</th>
 </tr>
 
@@ -65,6 +65,11 @@ tby_branch_destroy(branch:TbyBranch)
 </td> 
 
 </td>
+</tr>
+
+<tr>
+  <th>`TbyCmd` for branches</th>
+  <th>Note</th>
 </tr>
 
 <!-- Row -->
