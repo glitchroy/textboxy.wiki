@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Contents**
+
+- [`TbyBranch`](#tbybranch)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 This article provides a full API reference for scripts intended to be used by the user.  
 - `variable:Type` syntax refers to the expected type the variable should have
 - `?variable:Type` denotes that the argument is optional

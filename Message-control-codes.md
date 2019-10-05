@@ -1,3 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Contents**
+
+- [Events](#events)
+  - [<samp>Pause</samp>](#samppausesamp)
+  - [<samp>Speed</samp>](#sampspeedsamp)
+  - [<samp>Script</samp>](#sampscriptsamp)
+  - [<samp>Wait</samp>](#sampwaitsamp)
+- [Formatting commands](#formatting-commands)
+  - [<samp>Reset</samp>](#sampresetsamp)
+  - [<samp>Font</samp>](#sampfontsamp)
+  - [<samp>Color</samp>](#sampcolorsamp)
+  - [<samp>Sprite</samp>](#sampspritesamp)
+  - [<samp>Alignment</samp>](#sampalignmentsamp)
+  - [Further formatting commands](#further-formatting-commands)
+- [Formatting flags](#formatting-flags)
+  - [<samp>Rainbow</samp>](#samprainbowsamp)
+  - [<samp>Shake</samp>](#sampshakesamp)
+  - [<samp>Wave</samp>](#sampwavesamp)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Events
 
 ## <samp>Pause</samp>

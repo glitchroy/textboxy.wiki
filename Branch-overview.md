@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Contents**
+
+- [Branch lifecycle](#branch-lifecycle)
+  - [Creating a branch](#creating-a-branch)
+  - [Executing a branch](#executing-a-branch)
+  - [Destroying a branch](#destroying-a-branch)
+  - [Why do you need to destroy a branch?](#why-do-you-need-to-destroy-a-branch)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 The `TbyBranch` is the most important structure in textboxy. It takes a series of commands and executes them in order. The commands can range from displaying text to changing options, evaluating a condition or setting variables.
 
 # Branch lifecycle
