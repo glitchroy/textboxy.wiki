@@ -1,11 +1,17 @@
-<code>
-<big>
+<kbd>
+<h3>
 
 * [Home](./Home)
 * [Installation](./Installation)
 * [Updating](./Updating)
 * [Getting started](./Getting-started)
-* **Documentation**
+</h3>
+</kbd>
+
+<kbd>
+<h3>
+
+* Documentation
   * Basic
     * [TbyTypes](./TbyTypes)
     * [TbyConfig](./TbyConfig)
@@ -16,7 +22,20 @@
     * [Adding new fonts](./Adding-new-fonts)
   * Tips
     * [Shorthands](./Shorthands)
+</h3>
+</kbd>
+
+<kbd>
+<h3>
+
 * [Examples](./Examples)
+</h3>
+</kbd>
+
+<kbd>
+<h3>
+
 * Technical overview
   * [objTby](./objTby)
-</code>
+</h3>
+</kbd>
