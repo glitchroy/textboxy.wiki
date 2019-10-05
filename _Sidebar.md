@@ -24,15 +24,19 @@
 
 <ol>Basics:</ol>
 
-* [TbyTypes](./TbyTypes)
-* [TbyConfig](./TbyConfig)
+* [Branch overview](./Branch-overview)
+* [Branch config options](./Branch-config-options)
+* [The `tby_config()` file](./The-tby_config()-file)
 * [Message control codes](./Message-control-codes)
 
 <ol>Advanced:</ol>
 
+* [Profiles](./Profiles)
+* [Conditionals and pointers](./Conditionals-and-pointers)
 * [Hooks](./Hooks)
 * [External strings](./External-strings)
 * [Adding new fonts](./Adding-new-fonts)
+* [Scribble options](./Scribble-options)
 
 <ol>Tips:</ol>
 
@@ -63,6 +67,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 * [objTby](./objTby)
+* [GMEdit features](./GMEdit-features)
+* [Scribble](./Scribble)
 </h3>
 </div>
 </kbd>
