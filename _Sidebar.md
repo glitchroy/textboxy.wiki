@@ -2,7 +2,7 @@
 
 <kbd>
 <div align="left">
-<h2><div align="center">textboxy</div></h2>
+<h1><div align="center">textboxy</div></h1>
 <h3>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -18,7 +18,7 @@
 
 <kbd>
 <div align="left">
-<h2 align="center">Documentation</h2>
+<h1 align="center">Documentation</h1>
 <h3>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -45,7 +45,7 @@
 
 <kbd>
 <div align="left">
-<h2 align="center">Examples</h2>
+<h1 align="center">Examples</h1>
 <h3>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -58,7 +58,7 @@
 
 <kbd>
 <div align="left">
-<h2 align="center">Technical overview</h2>
+<h1 align="center">Technical overview</h1>
 <h3>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
