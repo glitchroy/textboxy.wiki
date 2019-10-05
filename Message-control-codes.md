@@ -3,21 +3,21 @@
 **Contents**
 
 - [Events](#events)
-  - [<samp>Pause</samp>](#samppausesamp)
-  - [<samp>Speed</samp>](#sampspeedsamp)
-  - [<samp>Script</samp>](#sampscriptsamp)
-  - [<samp>Wait</samp>](#sampwaitsamp)
+  - [<samp>Pause</samp>](#pause)
+  - [<samp>Speed</samp>](#speed)
+  - [<samp>Script</samp>](#script)
+  - [<samp>Wait</samp>](#wait)
 - [Formatting commands](#formatting-commands)
-  - [<samp>Reset</samp>](#sampresetsamp)
-  - [<samp>Font</samp>](#sampfontsamp)
-  - [<samp>Color</samp>](#sampcolorsamp)
-  - [<samp>Sprite</samp>](#sampspritesamp)
-  - [<samp>Alignment</samp>](#sampalignmentsamp)
+  - [<samp>Reset</samp>](#reset)
+  - [<samp>Font</samp>](#font)
+  - [<samp>Color</samp>](#color)
+  - [<samp>Sprite</samp>](#sprite)
+  - [<samp>Alignment</samp>](#alignment)
   - [Further formatting commands](#further-formatting-commands)
 - [Formatting flags](#formatting-flags)
-  - [<samp>Rainbow</samp>](#samprainbowsamp)
-  - [<samp>Shake</samp>](#sampshakesamp)
-  - [<samp>Wave</samp>](#sampwavesamp)
+  - [<samp>Rainbow</samp>](#rainbow)
+  - [<samp>Shake</samp>](#shake)
+  - [<samp>Wave</samp>](#wave)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ---

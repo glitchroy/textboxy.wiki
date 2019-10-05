@@ -2,12 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
 
-- [<samp>TbyConfig.Skin</samp>](#samptbyconfigskinsamp)
-- [<samp>TbyConfig.Instance</samp>](#samptbyconfiginstancesamp)
-- [<samp>TbyConfig.Callback</samp>](#samptbyconfigcallbacksamp)
-- [<samp>TbyConfig.Placement</samp>](#samptbyconfigplacementsamp)
-- [<samp>TbyConfig.Sound</samp>](#samptbyconfigsoundsamp)
-- [<samp>TbyConfig.SoundPitch</samp>](#samptbyconfigsoundpitchsamp)
+- [<samp>TbyConfig.Skin</samp>](#tbyconfigskin)
+- [<samp>TbyConfig.Instance</samp>](#tbyconfiginstance)
+- [<samp>TbyConfig.Callback</samp>](#tbyconfigcallback)
+- [<samp>TbyConfig.Placement</samp>](#tbyconfigplacement)
+- [<samp>TbyConfig.Sound</samp>](#tbyconfigsound)
+- [<samp>TbyConfig.SoundPitch</samp>](#tbyconfigsoundpitch)
 - [Text effect options for scribble](#text-effect-options-for-scribble)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
