@@ -2,8 +2,9 @@
 
 <kbd align="left">
 <div align="left">
-<h2 align="center">textboxy</h2>
+<h2><div align="center">textboxy</div></h2>
 <h3>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 * [Home](./Home)
 * [Installation](./Installation)
@@ -19,6 +20,7 @@
 <div align="left">
 <h2 align="center">Documentation</h2>
 <h3>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <ol>Basics:</ol>
 
@@ -45,6 +47,7 @@
 <div align="left">
 <h2 align="center">Examples</h2>
 <h3>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 * [Examples](./Examples)
 </h3>
@@ -57,6 +60,7 @@
 <div align="left">
 <h2 align="center">Technical overview</h2>
 <h3>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 * [objTby](./objTby)
 </h3>
