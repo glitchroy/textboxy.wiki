@@ -13,6 +13,8 @@
 </div>
 </kbd>
 
+<h3></h3>
+
 <kbd align="left">
 <div align="left">
 <h2 align="center">Documentation</h2>
@@ -37,6 +39,8 @@
 </div>
 </kbd>
 
+<h3></h3>
+
 <kbd align="left">
 <div align="left">
 <h2 align="center">Examples</h2>
@@ -46,6 +50,8 @@
 </h3>
 </div>
 </kbd>
+
+<h3></h3>
 
 <kbd align="left">
 <div align="left">
