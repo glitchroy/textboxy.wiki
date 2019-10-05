@@ -8,14 +8,16 @@
 </h3>
 </kbd>
 
+
+<h3>Documentation</h3>
+
 <kbd>
+<h2>Basic</h2>
 <h3>
 
-* Documentation
-  * Basic
-    * [TbyTypes](./TbyTypes)
-    * [TbyConfig](./TbyConfig)
-    * [Message control codes](./Message-control-codes)
+* [TbyTypes](./TbyTypes)
+* [TbyConfig](./TbyConfig)
+* [Message control codes](./Message-control-codes)
   * Advanced
     * [Hooks](./Hooks)
     * [External strings](./External-strings)
