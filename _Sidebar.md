@@ -10,10 +10,10 @@
 
 
 <kbd>
-<b>Documentation</b>
+<h2 align="center">Documentation</h2>
 <h3>
 
-<ol><h3>Basics:</h3></ol>
+<ol>Basics:</ol>
 
 * [TbyTypes](./TbyTypes)
 * [TbyConfig](./TbyConfig)
