@@ -9,21 +9,22 @@
 </kbd>
 
 
-<h3>Documentation</h3>
-
 <kbd>
-<h2>Basic</h2>
+<h2>Documentation</h2>
 <h3>
 
+Basic:
 * [TbyTypes](./TbyTypes)
 * [TbyConfig](./TbyConfig)
 * [Message control codes](./Message-control-codes)
-  * Advanced
-    * [Hooks](./Hooks)
-    * [External strings](./External-strings)
-    * [Adding new fonts](./Adding-new-fonts)
-  * Tips
-    * [Shorthands](./Shorthands)
+
+Advanced:
+* [Hooks](./Hooks)
+* [External strings](./External-strings)
+* [Adding new fonts](./Adding-new-fonts)
+
+Tips:
+* [Shorthands](./Shorthands)
 </h3>
 </kbd>
 
