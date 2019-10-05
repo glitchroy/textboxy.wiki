@@ -2,6 +2,7 @@
 
 <kbd align="left">
 <div align="left">
+<h2 align="center">textboxy</h2>
 <h3>
 
 * [Home](./Home)
@@ -23,12 +24,14 @@
 * [TbyConfig](./TbyConfig)
 * [Message control codes](./Message-control-codes)
 
-Advanced:
+<ol>Advanced:</ol>
+
 * [Hooks](./Hooks)
 * [External strings](./External-strings)
 * [Adding new fonts](./Adding-new-fonts)
 
-Tips:
+<ol>Tips:</ol>
+
 * [Shorthands](./Shorthands)
 </h3>
 </div>
@@ -36,6 +39,7 @@ Tips:
 
 <kbd align="left">
 <div align="left">
+<h2 align="center">Examples</h2>
 <h3>
 
 * [Examples](./Examples)
@@ -45,10 +49,10 @@ Tips:
 
 <kbd align="left">
 <div align="left">
+<h2 align="center">Technical overview</h2>
 <h3>
 
-* Technical overview
-  * [objTby](./objTby)
+* [objTby](./objTby)
 </h3>
 </div>
 </kbd>
