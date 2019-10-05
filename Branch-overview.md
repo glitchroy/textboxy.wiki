@@ -7,7 +7,7 @@ To create a branch, use the `tby_branch_create()` script. It will return the bra
 The script takes an array with `TbyCmd` types as an argument.
 
 ### Example
-```gml
+```js
 var _branch = tby_branch_create([/* ... commands ... */]);
 ```
 
@@ -42,7 +42,7 @@ If, however, the branch is shown mutiple times (e.g. NPC dialogue), the branch s
 <sup>See [issue #30](https://github.com/glitchroy/textboxy/issues/30) for discussion about memory management.</sup>
 ### Example
 This is an example NPC `obj_npc`.
-```gml
+```js
 // CREATE event
 branch = tby_branch_create([/* ... commands ... */]);
 ----------------
