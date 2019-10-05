@@ -1,4 +1,6 @@
 <div align="center">
+
+<div align="left">
 <kbd align="left">
 <h3>
 
@@ -8,8 +10,9 @@
 * [Getting started](./Getting-started)
 </h3>
 </kbd>
+</div>
 
-
+<div align="left">
 <kbd align="left">
 <h2 align="center">Documentation</h2>
 <h3>
@@ -29,14 +32,18 @@ Tips:
 * [Shorthands](./Shorthands)
 </h3>
 </kbd>
+</div>
 
+<div align="left">
 <kbd align="left">
 <h3>
 
 * [Examples](./Examples)
 </h3>
 </kbd>
+</div>
 
+<div align="left">
 <kbd align="left">
 <h3>
 
@@ -44,4 +51,6 @@ Tips:
   * [objTby](./objTby)
 </h3>
 </kbd>
+</div>
+
 </div>
