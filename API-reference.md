@@ -9,7 +9,9 @@ This article provides a full API reference for scripts intended to be used by th
 <!-- -->
 
 <tr>
-  <th>TbyBranch lifecycle</th>
+  <th>
+
+`TbyBranch` lifecycle</th>
   <th>Note</th>
 </tr>
 
