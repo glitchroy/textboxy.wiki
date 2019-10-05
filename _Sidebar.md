@@ -26,7 +26,7 @@
 
 * [Branch overview](./Branch-overview)
 * [Branch config options](./Branch-config-options)
-* [The `tby_config()` file](./The-tby_config()-file)
+* [The `tby_config()` script](./The-tby_config()-script)
 * [Message control codes](./Message-control-codes)
 
 <ol>Advanced:</ol>
