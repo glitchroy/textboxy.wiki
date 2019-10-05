@@ -1,18 +1,3 @@
-## <samp>Reset</samp>
-Resets all effects.
-### Reference
-```gml
-[]
-```
-### Example
-```js
-tby_branch_create([
-  /* ... */
-  tby_add_box("[c_red]I'm red![] I'm default!"),
-  /* ... */
-]);
-```
-
 # Events
 
 ## <samp>Pause</samp>
@@ -79,6 +64,22 @@ tby_branch_create([
 ```
 
 # Formatting commands
+
+## <samp>Reset</samp>
+Resets all effects.
+### Reference
+```gml
+[]
+```
+### Example
+```js
+tby_branch_create([
+  /* ... */
+  tby_add_box("[c_red]I'm red![] I'm default!"),
+  /* ... */
+]);
+```
+
 
 ## <samp>Font</samp>
 Changes the font used.
