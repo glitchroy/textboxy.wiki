@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
 
-- [`TbyBranch`](#tbybranch)
+- [<samp>TbyBranch</samp>](#tbybranch)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -11,7 +11,7 @@ This article provides a full API reference for scripts intended to be used by th
 - `?variable:Type` denotes that the argument is optional
 - `variable:Type = value` denotes that the variable has a default value of `value` if no other value is provided
 
-# `TbyBranch`
+# <samp>TbyBranch</samp>
 <table>
 <!-- -->
 <!-- -->
