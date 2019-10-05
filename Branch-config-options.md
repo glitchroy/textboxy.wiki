@@ -1,4 +1,4 @@
-The `tby_add_config()` script inside a branch can modify a number of config options. These are the available options,
+The `tby_add_config()` script inside a branch can modify a number of config options. These are the available options.
 
 <table>
 <tr>
