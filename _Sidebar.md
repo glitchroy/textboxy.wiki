@@ -1,4 +1,5 @@
-<kbd>
+<div align="center">
+<kbd align="left">
 <h3>
 
 * [Home](./Home)
@@ -9,7 +10,7 @@
 </kbd>
 
 
-<kbd>
+<kbd align="left">
 <h2 align="center">Documentation</h2>
 <h3>
 
@@ -29,17 +30,18 @@ Tips:
 </h3>
 </kbd>
 
-<kbd>
+<kbd align="left">
 <h3>
 
 * [Examples](./Examples)
 </h3>
 </kbd>
 
-<kbd>
+<kbd align="left">
 <h3>
 
 * Technical overview
   * [objTby](./objTby)
 </h3>
 </kbd>
+</div>
