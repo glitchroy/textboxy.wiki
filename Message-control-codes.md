@@ -76,7 +76,7 @@ tby_branch_create([
 Waits for the user to press the advance key before continuing showing the message.
 ### Reference
 ```gml
-[script,<script_name>,<optional_arguments>]
+[wait]
 ```
 ### Example
 ```js
