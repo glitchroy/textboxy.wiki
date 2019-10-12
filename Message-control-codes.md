@@ -5,7 +5,6 @@
 - [Events](#events)
   - [<samp>Pause</samp>](#pause)
   - [<samp>Speed</samp>](#speed)
-  - [<samp>Script</samp>](#script)
   - [<samp>Wait</samp>](#wait)
 - [Formatting commands](#formatting-commands)
   - [<samp>Reset</samp>](#reset)
@@ -51,22 +50,6 @@ Changes the text speed. A higher `number` corresponds to a higher typewriter spe
 tby_branch_create([
   /* ... */
   tby_add_box("Let's talk [speed,0.1]slowly[]."),
-  /* ... */
-]);
-```
-
-
-## <samp>Script</samp>
-Calls the specified script with optional arguments.
-### Reference
-```gml
-[script,<script_name>,<optional_arguments>]
-```
-### Example
-```js
-tby_branch_create([
-  /* ... */
-  tby_add_box("I'll show you a message box![script,show_message,Hey there]"),
   /* ... */
 ]);
 ```
