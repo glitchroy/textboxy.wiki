@@ -177,6 +177,25 @@ Please see [branch config options](https://github.com/glitchroy/textboxy/wiki/Br
 <!-- Definition -->
 <td>
 <pre lang="gml">
+tby_add_script(script:Script,
+               ?...arguments:any)
+</pre>
+</td>
+
+<!-- Note -->
+<td>
+`script` is a script resource, e.g. `function`. Do not call the function, e.g. `function()`.
+</td> 
+
+</td>
+</tr>
+
+<!-- Row -->
+<tr>
+
+<!-- Definition -->
+<td>
+<pre lang="gml">
 tby_add_set_var(identifier:String,
                 value:any,
                 instance = id)
