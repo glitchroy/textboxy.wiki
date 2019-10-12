@@ -184,6 +184,7 @@ tby_add_script(script:Script,
 
 <!-- Note -->
 <td>
+
 `script` is a script resource, e.g. `function`. Do not call the function, e.g. `function()`.
 </td> 
 
